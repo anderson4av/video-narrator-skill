@@ -1,0 +1,25 @@
+{
+  "name": "video-narrator-skill",
+  "version": "2.0.0",
+  "description": "智能影视解说视频生成工具 - OpenClaw Skill",
+  "main": "video-narrator.js",
+  "bin": {
+    "video-narrator": "./video-narrator.js"
+  },
+  "scripts": {
+    "test": "echo 'Error: no test specified' && exit 1"
+  },
+  "keywords": [
+    "video",
+    "narrator",
+    "ai",
+    "tts",
+    "asr",
+    "subtitle"
+  ],
+  "author": "Anderson",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
